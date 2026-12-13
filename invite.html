@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바로 Pro 초대</title>
+<meta property="og:title" content="바로 Pro 매장 초대">
+<meta property="og:description" content="링크를 누르면 회원가입 없이 매장과 연결돼요.">
+<style>
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; background:#F7F5FB; color:#1F1A2B; }
+  .wrap { max-width:420px; margin:0 auto; padding:48px 24px; text-align:center; }
+  h1 { font-size:22px; margin:0 0 8px; }
+  p { font-size:15px; line-height:1.6; color:#5B5568; margin:0 0 20px; }
+  .code { font-size:32px; font-weight:800; letter-spacing:6px; background:#fff; border:1.5px solid #E4DDF0; border-radius:14px; padding:18px 0; margin:0 0 12px; }
+  .btn { display:block; text-decoration:none; font-size:16px; font-weight:700; border-radius:12px; padding:16px; margin:10px 0; }
+  .primary { background:#2B2140; color:#fff; }
+  .ghost { background:#fff; color:#6C4AB6; border:1.5px solid #6C4AB6; }
+  .small { font-size:13px; color:#8A8497; margin-top:24px; line-height:1.6; }
+  button.copy { font-size:14px; border:0; background:none; color:#6C4AB6; text-decoration:underline; cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>바로 Pro 매장 초대</h1>
+  <p>원장님이 보낸 초대예요.<br>회원가입·비밀번호 없이 바로 연결돼요.</p>
+  <div class="code" id="code">--------</div>
+  <button class="copy" id="copy">코드 복사하기</button>
+  <a class="btn primary" id="open" href="#">바로 Pro 열고 연결하기</a>
+  <a class="btn ghost" id="store" href="#">바로 Pro 설치하기</a>
+  <div class="small">앱을 설치한 뒤에는 첫 화면에서<br>'소속 디자이너예요 · 초대 코드로 시작하기'를 누르고 위 코드를 입력해 주세요.<br>코드는 7일 동안 쓸 수 있어요.</div>
+</div>
+<script>
+  var code = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
+  document.getElementById('code').textContent = code || '--------';
+  var ua = navigator.userAgent;
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua);
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.hairon.designer';
+  var APPSTORE = 'https://apps.apple.com/kr/app/id6826122535';
+  var scheme = 'hairapp-designer://auth/invite?code=' + encodeURIComponent(code);
+  var openUrl = isAndroid
+    ? 'intent://auth/invite?code=' + encodeURIComponent(code) + '#Intent;scheme=hairapp-designer;package=com.hairon.designer;S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end'
+    : scheme;
+  document.getElementById('open').href = openUrl;
+  document.getElementById('store').href = isIOS ? APPSTORE : PLAY;
+  document.getElementById('copy').onclick = function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(code).then(function () { document.getElementById('copy').textContent = '복사했어요'; });
+  };
+</script>
+</body>
+</html>
