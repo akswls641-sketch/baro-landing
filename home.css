@@ -263,3 +263,88 @@ a { color: inherit; text-decoration: none; }
   .refund-table th, .refund-table td { padding: 11px 10px; }
   .store { padding: 12px 18px; font-size: 15px; }
 }
+
+/* ══ 원장님·디자이너님 페이지 (partner.html) ══ */
+.top.dark { background: rgba(36,21,54,.94); }
+.top.dark .brand { color: #fff; }
+.top.dark nav a { color: #CFC6DD; }
+.top.dark nav a:hover { color: #fff; }
+.top.dark nav .cta { background: var(--pop); color: var(--ink); }
+.top.dark nav .cta:hover { background: #fff; color: var(--ink); }
+.brand .pro-tag { font-size: 14px; font-weight: 900; background: var(--pop); color: var(--ink); border-radius: 8px; padding: 2px 8px; margin-left: 6px; vertical-align: 6px; letter-spacing: 0; }
+
+.p-hero { background: var(--p-deep); color: #fff; overflow: hidden; }
+.p-hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 50px; align-items: center; padding-top: 90px; padding-bottom: 110px; }
+.p-hero .eyebrow { background: rgba(255,255,255,.1); color: var(--pop); }
+.p-hero h1 { font-size: clamp(38px, 5.2vw, 70px); line-height: 1.14; font-weight: 900; letter-spacing: -3px; }
+.p-hero h1 em { font-style: normal; color: #C9A8F2; }
+.p-hero .lead { font-size: clamp(17px, 1.6vw, 20px); color: #CFC6DD; margin-top: 24px; }
+.p-hero .stores .store { background: #fff; color: var(--ink); }
+.store.pc { background: var(--pop) !important; color: var(--ink) !important; }
+.store.pc.dark { background: var(--ink) !important; color: #fff !important; }
+
+/* PC 화면 그림 */
+.pc-win { background: #fff; border-radius: 18px; box-shadow: 0 40px 80px rgba(0,0,0,.35); overflow: hidden; color: var(--ink); max-width: 480px; margin-left: auto; }
+.pc-bar { background: #EFEAF6; padding: 10px 14px; display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 800; color: var(--sub); }
+.pc-bar i { width: 10px; height: 10px; border-radius: 50%; background: #D5CBE3; display: inline-block; }
+.pc-bar span { margin-left: 6px; }
+.pc-bar .pin { margin-left: auto; font-size: 11px; background: #fff; border-radius: 6px; padding: 2px 8px; color: var(--p); }
+.pc-body { padding: 16px; display: grid; gap: 10px; }
+.pc-call { border: 1.5px solid var(--line); border-radius: 14px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; animation: rise .6s ease both; }
+.pc-call.new { border-color: var(--p); background: #FBF8FE; }
+.pc-call .what { font-weight: 900; font-size: 15px; }
+.pc-call .meta { font-size: 12px; color: var(--sub); }
+.pc-call .ok { background: var(--p); color: #fff; font-weight: 800; font-size: 13px; border-radius: 10px; padding: 8px 14px; grid-row: span 2; }
+.pc-call .ok.gray { background: #EEE; color: #888; }
+.pc-who { display: flex; gap: 8px; flex-wrap: wrap; padding-top: 4px; }
+.pc-who b { font-size: 12px; font-weight: 800; border-radius: 999px; padding: 5px 10px; background: var(--p-soft); color: var(--p-dark); }
+.pc-who b.off { background: #F1F1F1; color: #A5A5A5; }
+.pc-match { background: var(--p); color: #fff; border-radius: 14px; padding: 12px 14px; font-weight: 800; font-size: 14px; }
+.pc-match small { display: block; font-weight: 600; opacity: .85; font-size: 12px; }
+.ring { position: absolute; }
+
+/* 시작 단계 */
+.start-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 60px; }
+.start-steps .step { min-height: 260px; }
+.start-steps .who { display: inline-block; font-size: 13px; font-weight: 800; color: #fff; background: var(--p); border-radius: 999px; padding: 3px 12px; margin-top: 26px; }
+.start-steps .step h3 { margin-top: 12px; }
+
+/* PC 프로그램 */
+.pc-sec { background: var(--p-soft); border-radius: 48px; margin: 0 16px; }
+.pc-sec .wrap { display: grid; grid-template-columns: .95fr 1.05fr; gap: 60px; align-items: center; }
+.pc-feats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 34px; }
+.pc-feat { background: #fff; border-radius: 20px; padding: 20px; }
+.pc-feat .ic { font-size: 26px; }
+.pc-feat h4 { font-size: 17px; font-weight: 800; margin-top: 8px; }
+.pc-feat p { font-size: 14px; color: var(--sub); margin-top: 4px; }
+.dl-box { background: #fff; border-radius: 28px; padding: 34px; box-shadow: 0 20px 50px rgba(60,30,100,.1); }
+.dl-box h3 { font-size: 26px; font-weight: 900; letter-spacing: -.5px; }
+.dl-box .ver { font-size: 14px; color: var(--sub); margin-top: 6px; }
+.dl-box .store { margin-top: 22px; }
+.warn { margin-top: 26px; border-top: 1px dashed var(--line); padding-top: 22px; }
+.warn h4 { font-size: 16px; font-weight: 900; }
+.warn p.note { font-size: 14px; color: var(--sub); margin-top: 6px; }
+.warn ol { margin-top: 14px; padding-left: 0; list-style: none; display: grid; gap: 10px; counter-reset: w; }
+.warn li { font-size: 14.5px; color: var(--ink); background: #FAF8FD; border-radius: 12px; padding: 12px 14px 12px 48px; position: relative; counter-increment: w; }
+.warn li::before { content: counter(w); position: absolute; left: 14px; top: 11px; width: 24px; height: 24px; border-radius: 50%; background: var(--p); color: #fff; font-weight: 900; font-size: 13px; display: grid; place-items: center; }
+.warn li b { color: var(--p-dark); }
+.warn .grp { font-size: 13px; font-weight: 800; color: var(--p); margin-top: 16px; }
+
+.fee-box { border: 1.5px solid var(--line); border-radius: 24px; padding: 28px 30px; margin-top: 40px; font-size: 15px; color: var(--sub); }
+.fee-box strong { color: var(--ink); display: block; font-size: 17px; margin-bottom: 6px; }
+.switch-link { display: inline-block; margin-top: 18px; font-weight: 800; color: var(--p); border-bottom: 2px solid var(--p-mid); }
+.final.dark { background: var(--p-deep); }
+
+@media (max-width: 1000px) {
+  .p-hero .wrap, .pc-sec .wrap { grid-template-columns: 1fr; }
+  .pc-win { margin: 0 auto; }
+  .start-steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .p-hero .wrap { padding-top: 50px; padding-bottom: 70px; }
+  .p-hero h1 { letter-spacing: -2px; }
+  .pc-sec { border-radius: 32px; margin: 0 10px; }
+  .pc-feats { grid-template-columns: 1fr; }
+  .dl-box { padding: 24px 20px; }
+  .start-steps .step { min-height: 0; }
+}
