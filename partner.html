@@ -231,6 +231,7 @@
       <span class="brand">바로</span>
       <div class="links">
         <a href="terms.html">이용약관</a>
+        <a class="terms-now" href="terms-v1.3.html">현행 이용약관(2027. 1. 17.까지)</a>
         <a class="strong" href="privacy.html">개인정보처리방침</a>
         <a href="location.html">위치기반서비스 이용약관</a>
       </div>
@@ -273,6 +274,12 @@
         })
         .catch(function () {});
     })();
+  </script>
+  <script>
+    // 현행 이용약관 연결: 시행 기간에 맞는 버전으로 자동 연결하고, 개정 약관 시행일(2027. 1. 18.) 뒤에는 숨깁니다.
+    (function(){var a=document.querySelector('.terms-now');if(!a)return;var d=new Date(Date.now()+9*3600000).toISOString().slice(0,10);
+      if(d>='2027-01-18'){a.remove();return;}
+      a.href=d>='2027-01-14'?'terms-v1.5.html':d>='2027-01-04'?'terms-v1.4.html':'terms-v1.3.html';})();
   </script>
 </body>
 </html>
