@@ -418,3 +418,58 @@ html { scroll-padding-top: 76px; }
   .ad-sec { padding: 64px 0; }
   .ad-pts { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
 }
+
+/* ══ 광고용 Pro 페이지: 사전 입점 문구, PC 프로그램 소개 ══ */
+.ad-what { font-size: 17px; color: #E4DDEE; margin-top: 18px; max-width: 520px; }
+.ad-pc-link { display: none; }
+.fee-when { display: block; font-weight: 800; color: var(--ink); margin-top: 14px; }
+.ad-pc .wrap { display: block; }
+.desk { max-width: 860px; margin: 44px auto 0; background: #2A2438; border-radius: 22px; padding: 0 10px 10px; box-shadow: 0 30px 70px rgba(60,30,100,.22); }
+.desk-bar { display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 8px; color: #B9B0C9; font-size: 12px; font-weight: 700; }
+.desk-bar i { width: 9px; height: 9px; border-radius: 50%; background: #5B5270; }
+.desk-bar span { margin-left: 8px; }
+.desk-body { display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; align-items: start; background: #EDEAF2; border-radius: 14px; padding: 14px; }
+.rsv { background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid #DAD5E3; }
+.rsv-top { display: flex; align-items: baseline; gap: 10px; padding: 11px 14px; background: #F4F4F6; border-bottom: 1px solid #E3E0EA; }
+.rsv-top b { font-size: 14px; color: #3A3646; }
+.rsv-top span { font-size: 11.5px; color: #8A8496; }
+.rsv-grid { display: grid; grid-template-columns: 54px 1fr; gap: 6px 8px; padding: 12px 14px 14px; align-items: center; }
+.rsv-grid .t { font-size: 12px; color: #8A8496; font-weight: 700; }
+.rsv-grid .b { font-size: 12.5px; font-weight: 700; border-radius: 8px; padding: 8px 10px; }
+.rsv-grid .b.on { background: #E3ECF7; color: #2F4A6B; }
+.rsv-grid .b.on.c2 { background: #E6F3EA; color: #2E5A3C; }
+.rsv-grid .b.free { background: #fff; color: #A39DB0; border: 1.5px dashed #CFC9DA; }
+.pc-win.mini { max-width: none; margin: 0; box-shadow: 0 14px 30px rgba(55,44,85,.28); border: 2px solid var(--p); }
+.pc-win.mini .pc-body { padding: 10px; }
+.desk-note { text-align: center; font-size: 14px; color: var(--sub); margin-top: 16px; }
+.pc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; margin-top: 50px; }
+.pc-grid .pc-feats { margin-top: 0; }
+.pc-how { margin: 22px 0 0 20px; font-size: 14.5px; color: var(--sub); }
+.pc-how li { margin-top: 8px; }
+.pc-how b { color: var(--ink); }
+.pc-how a { color: var(--p); font-weight: 700; text-decoration: underline; }
+.pc-how .on-phone { display: none; }
+.dl-box .ver { line-height: 1.5; }
+@media (max-width: 1000px) {
+  .pc-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 760px) {
+  .ad-what { font-size: 14.5px; margin-top: 10px; line-height: 1.5; }
+  .ad-zero { margin-top: 12px; }
+  .ad-hero .stores .store.pc { display: none; }
+  .ad-pc-link { display: block; margin-top: 12px; font-size: 14px; font-weight: 800; color: var(--pop); }
+  .ad-sub { margin-top: 14px; font-size: 13.5px; }
+  .pc-how .on-phone { display: inline; }
+  .desk { margin-top: 28px; padding: 0 6px 6px; border-radius: 16px; }
+  .desk-body { grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; border-radius: 10px; }
+  .rsv-top { padding: 8px; flex-direction: column; gap: 0; }
+  .rsv-top b { font-size: 12px; } .rsv-top span { font-size: 9.5px; }
+  .rsv-grid { grid-template-columns: 30px 1fr; gap: 4px 4px; padding: 8px 6px; }
+  .rsv-grid .t { font-size: 9.5px; } .rsv-grid .b { font-size: 10px; padding: 6px 5px; border-radius: 6px; }
+  .pc-win.mini .pc-bar span { font-size: 10px; } .pc-win.mini .pc-bar .pin { display: none; }
+  .pc-win.mini .pc-body { padding: 6px; }
+  .pc-win.mini .pc-call { padding: 8px; gap: 6px; }
+  .pc-win.mini .what { font-size: 11.5px; } .pc-win.mini .meta { font-size: 9.5px; }
+  .pc-win.mini .ok { font-size: 10.5px; padding: 6px 8px; }
+  .desk-note { font-size: 12.5px; }
+}
