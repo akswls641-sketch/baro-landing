@@ -27,6 +27,9 @@
 <script>
   // 매장 PC 프로그램 로그인 화면 QR이 여는 페이지 — 휴대폰 종류에 맞는 스토어로 보낸다
   (function () {
+    // 광고용 주소 barohair.com/pro (.html 없이 연 경우)는 원장님·디자이너님 소개 페이지를 먼저 보여 준다.
+    // QR 주소(pro.html)는 아래에서 지금처럼 스토어로 보낸다.
+    if (!/\.html$/i.test(location.pathname)) { location.replace('/partner.html' + location.search); return; }
     var ua = navigator.userAgent || '';
     var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     var isAndroid = /Android/i.test(ua);
