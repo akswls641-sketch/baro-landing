@@ -422,7 +422,6 @@ html { scroll-padding-top: 76px; }
 /* ══ 광고용 Pro 페이지: 사전 입점 문구, PC 프로그램 소개 ══ */
 .ad-what { font-size: 17px; color: #E4DDEE; margin-top: 18px; max-width: 520px; }
 .ad-pc-link { display: none; }
-.fee-when { display: block; font-weight: 800; color: var(--ink); margin-top: 14px; }
 .ad-pc .wrap { display: block; }
 .desk { max-width: 860px; margin: 44px auto 0; background: #2A2438; border-radius: 22px; padding: 0 10px 10px; box-shadow: 0 30px 70px rgba(60,30,100,.22); }
 .desk-bar { display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 8px; color: #B9B0C9; font-size: 12px; font-weight: 700; }
