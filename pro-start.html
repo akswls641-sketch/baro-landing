@@ -164,7 +164,7 @@
         </div>
         <div class="dl-box reveal">
           <h3>PC 프로그램 받기</h3>
-          <p class="ver">Windows 10 이상(64비트) 전용 · Mac은 지원하지 않아요 · 설치 파일 약 121MB · <span id="pc-ver">최신 버전</span></p>
+          <p class="ver">Windows 10 이상(64비트) 전용 · Mac은 지원하지 않아요 · 설치 파일 약 115MB · <span id="pc-ver">최신 버전</span></p>
           <a class="store pc dark pc-dl" href="https://github.com/akswls641-sketch/baro-landing/releases/latest" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.3 10 3.2v7.7H2V4.3zm9-1.2L22 1.5v9.4H11V3.1zM2 12h8v7.8L2 18.7V12zm9 0h11v9.5l-11-1.5V12z"/></svg>
             <span><small>매장 PC용 · Windows</small>PC 프로그램 받기</span>
@@ -179,7 +179,7 @@
             <dl>
               <dt>출처</dt><dd>바로가 직접 올린 공식 배포 파일 (<a href="https://github.com/akswls641-sketch/baro-landing/releases/latest" target="_blank" rel="noopener">GitHub 배포 페이지</a>)</dd>
               <dt>버전</dt><dd><span class="fi-ver">배포 페이지에서 확인</span></dd>
-              <dt>파일</dt><dd><span class="fi-name">BaroPro-Setup-(버전).exe</span> · <span class="fi-size">약 121MB</span></dd>
+              <dt>파일</dt><dd><span class="fi-name">BaroPro-Setup-(버전).exe</span> · <span class="fi-size">약 115MB</span></dd>
               <dt>확인값</dt><dd><code class="fi-hash">배포 페이지에서 확인 (SHA-256)</code></dd>
             </dl>
             <p class="fi-how"><b>받은 파일이 맞는지 확인하는 법</b> · 윈도우 검색창에 PowerShell 을 입력해 열고, <code>Get-FileHash 받은파일경로 -Algorithm SHA256</code> 을 실행해 나온 값이 위 확인값과 같은지 비교하세요. 값이 다르면 설치하지 말고 문의해 주세요.</p>
@@ -265,7 +265,7 @@
           var set = function (sel, text) { document.querySelectorAll(sel).forEach(function (e) { e.textContent = text; }); };
           if (rel.tag_name) set('.fi-ver', rel.tag_name.replace(/^v/, '') + (rel.published_at ? ' (' + rel.published_at.slice(0, 10) + ' 배포)' : ''));
           set('.fi-name', exe.name);
-          if (exe.size) set('.fi-size', '약 ' + Math.round(exe.size / 1000000) + 'MB (' + exe.size.toLocaleString() + '바이트)');
+          if (exe.size) set('.fi-size', '약 ' + Math.round(exe.size / 1048576) + 'MB (' + exe.size.toLocaleString() + '바이트)');
           if (exe.digest && /^sha256:/.test(exe.digest)) set('.fi-hash', exe.digest.replace(/^sha256:/, '').toUpperCase());
           var v = document.getElementById('pc-ver');
           if (v && rel.tag_name) v.textContent = '버전 ' + rel.tag_name.replace(/^v/, '');
