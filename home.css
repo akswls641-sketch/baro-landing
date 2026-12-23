@@ -374,3 +374,47 @@ html { scroll-padding-top: 76px; }
   .choice small { font-size: 11.5px; }
   .choice i { right: 10px; top: 10px; width: 22px; height: 22px; font-size: 12px; }
 }
+
+/* ══ 공식 워드마크·앱 아이콘 ══ */
+.brand { display: inline-flex; align-items: center; }
+.brand img { height: 46px; width: auto; display: block; }
+.choice i { display: none; }
+.choice .who { white-space: nowrap; padding-right: 44px; }
+.choice .who img { position: absolute; right: 14px; top: 14px; width: 36px; height: 36px; border-radius: 10px; box-shadow: 0 0 0 1px rgba(255,255,255,.28); }
+
+/* ══ 광고용 Pro 소개 페이지 (pro-start.html) ══ */
+.ad-zero { display: flex; align-items: center; gap: 14px; margin-top: 26px; padding: 14px 18px; border-radius: 20px; background: rgba(255,255,255,.08); border: 1.5px solid rgba(255,216,77,.55); max-width: 460px; }
+.ad-zero img { width: 54px; height: 54px; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255,255,255,.25); flex: none; }
+.ad-zero strong { display: block; font-size: 26px; font-weight: 900; letter-spacing: -1px; line-height: 1.2; }
+.ad-zero strong b { color: var(--pop); font-size: 1.3em; }
+.ad-zero span { display: block; font-size: 13.5px; color: #CFC6DD; margin-top: 2px; }
+.ad-hero .stores { margin-top: 20px; }
+.ad-stores .store.mine { box-shadow: 0 0 0 3px var(--pop); }
+.ad-sub { font-size: 16px; color: #CFC6DD; margin-top: 22px; max-width: 520px; }
+.ad-pts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+.ad-pt { background: var(--p-soft); border-radius: 24px; padding: 28px 24px; }
+.ad-pt .ic { font-size: 34px; }
+.ad-pt h3 { font-size: 20px; font-weight: 900; letter-spacing: -.5px; margin-top: 10px; }
+.ad-pt p { font-size: 15px; color: var(--sub); margin-top: 6px; }
+.fee-box a { color: var(--p); font-weight: 700; text-decoration: underline; }
+@media (max-width: 1000px) {
+  .ad-hero .wrap { grid-template-columns: 1fr; }
+  .ad-mock { display: none; }
+}
+@media (max-width: 760px) {
+  .brand img { height: 40px; }
+  .choice .who img { right: 10px; top: 10px; width: 30px; height: 30px; border-radius: 8px; }
+  .choice .who { padding-right: 32px; letter-spacing: -.5px; }
+  .ad-hero .wrap { padding-top: 22px; padding-bottom: 48px; }
+  .ad-hero h1 { font-size: clamp(34px, 10.5vw, 44px); letter-spacing: -2px; }
+  .ad-zero { margin-top: 16px; padding: 11px 14px; gap: 12px; border-radius: 16px; }
+  .ad-zero img { width: 46px; height: 46px; border-radius: 12px; }
+  .ad-zero strong { font-size: 23px; }
+  .ad-zero span { font-size: 12.5px; }
+  .ad-hero .stores { margin-top: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .ad-hero .stores .store { padding: 12px 12px; justify-content: center; }
+  .ad-hero .stores .store.pc { grid-column: 1 / -1; }
+  .ad-sub { font-size: 14.5px; margin-top: 16px; }
+  .ad-sec { padding: 64px 0; }
+  .ad-pts { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
+}
