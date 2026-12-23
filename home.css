@@ -472,3 +472,9 @@ html { scroll-padding-top: 76px; }
   .pc-win.mini .ok { font-size: 10.5px; padding: 6px 8px; }
   .desk-note { font-size: 12.5px; }
 }
+
+/* ══ 수수료 안내: 매칭 수수료 0% + 별도 비용 ══ */
+.fee-zero { display: block; font-size: 1.15em; font-weight: 900; color: var(--p); margin-bottom: 2px; }
+.pro .fee-zero { color: var(--pop); }
+.fee-extra { display: block; margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(128,120,150,.4); }
+.fee-extra b { color: inherit; font-weight: 800; }
