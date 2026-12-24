@@ -522,3 +522,4 @@ html { scroll-padding-top: 76px; }
 .file-info .fi-how b { color: var(--ink); }
 .row p small { display: block; margin-top: 8px; font-size: 13.5px; }
 .row p small a { color: var(--p); font-weight: 700; }
+.fee-list { display: block; margin-top: 4px; font-weight: 700; }
